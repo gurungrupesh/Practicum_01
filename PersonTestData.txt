@@ -1,0 +1,2 @@
+01, Rupesh, Gurung, Student, 2000
+02, Alina, Rai, Student, 2001
